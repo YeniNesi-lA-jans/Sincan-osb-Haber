@@ -1,0 +1,121 @@
+{
+  "bulletinDate": "2026-12-08",
+  "lastUpdatedAt": "2026-12-07T21:52:05.463Z",
+  "nextAutoUpdateAt": "2026-12-08T05:00:00.000Z",
+  "autoScheduleLabel": "Her gün 08:00 (TSİ)",
+  "updateTrigger": "auto",
+  "weather": {
+    "city": "Sincan",
+    "temp": "-4°C",
+    "condition": "PARÇALI BULUTLU",
+    "range": "Gece -4°C / Gündüz 0°C",
+    "live": true
+  },
+  "market": {
+    "usdRate": "50,99",
+    "goldGram": "6.194 TL",
+    "liveUsd": true,
+    "liveGold": true
+  },
+  "freshJobs": [],
+  "newsItems": [
+    {
+      "id": "rss-1-61736f20",
+      "title": "ASO 1. OSB'ye “En Çok Katkı Veren Organize Sanayi Bölgesi” ödülü",
+      "summary": "Ekonomim kaynağında 18 Kas 2026 tarihinde yayımlanan Sincan 1. OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Ekonomim",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORGh6T29Id0dWdGdIa2p0RmhmN1E1c1hDYmVxNjEyLU9IY3VyY3NGUGhEZk1XRnZ5SF9tZm5kb2tTUENzdG1JZUxPQy1NWV9RYUR0dWJXNHVERnJybGc1UUJSZDVXU2ZLVkV5LXRWOWFadmpvS1RfUUJMOGNLSGxSLXdkU3hSWnpTNG5tUi1JMjJRRmNFS2dkN1BHWEFmd1FYQnNqYXM4M0xJaHc?oc=5",
+      "publishedLabel": "18 Kas 2026",
+      "category": "yatirim",
+      "categoryLabel": "Yatırım & Sanayi",
+      "region": "Sincan 1. OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-2-616e6b61",
+      "title": "Ankara Haberleri - ASO 1. OSB’ye yıldız ödül - Yerel Haberler",
+      "summary": "Hürriyet kaynağında 19 Kas 2026 tarihinde yayımlanan Sincan 1. OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Hürriyet",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmVRdzRZRktrNWxzQkM4Zmd6ZzI1VkRqX3BuaFUzbEhuLWdNM0ZsMDFqNnpRSXoyN1BvY20zX2g3VW9OS3R3N01OdWEzWS13VWZNRE1wNFNUYkF1SFliT1VVb0JEQXd6REw2bS14aFRPOTJNYmhuMFpaVVNlVkU5VHVBd0tBOC1RTlE?oc=5",
+      "publishedLabel": "19 Kas 2026",
+      "category": "yatirim",
+      "categoryLabel": "Yatırım & Sanayi",
+      "region": "Sincan 1. OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-3-61736f20",
+      "title": "ASO 1. OSB’ye ‘OSB Yıldızları’ ödülü İhlas Haber Ajansı",
+      "summary": "İhlas Haber Ajansı kaynağında 18 Kas 2026 tarihinde yayımlanan Sincan 1. OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "İhlas Haber Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUjJ4NmtITDVFRDRwazBGdkdHb0w5N2U4UjhWbXNzZGN1MHlRaXN2YzgxdE1xTXVxcEpmLWVCcGQ0MGg3eG94ay03ZlRnWmZXeDFxSVlKN18tWTB0NWRCUG9qVEtMSWVQQWN4WDVhcTRlZWlyRkp4OHdWeHEzQjQyYk5SWDF5MWx4dmc?oc=5",
+      "publishedLabel": "18 Kas 2026",
+      "category": "yatirim",
+      "categoryLabel": "Yatırım & Sanayi",
+      "region": "Sincan 1. OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-4-73696e63",
+      "title": "Sincan OSB işçileri HABAŞ Katliamı'nı anlattı: Patronlara bir şey olmuyor, olan işçiye oluyor",
+      "summary": "Evrensel kaynağında 12 Kas 2026 tarihinde yayımlanan Sincan OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Evrensel",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNms2QnVQb3hQYnRBMF9vWFdOcURINmItM3k4NG14V3YxYzloT3lXQXhEcFR1NldZYzdCNVRJVnhDX0lKLVZ3eXNCSUo2MHpfRGVmTnNqWVZrZVV0b2x0QkZFa0dlcmc5ckxDX3AtLXM2TWpGOUxlQ2tkLU93QXJhVWFQZDd6RWJRWFJFV3hIRDNFbkhGcXluVjhCRFVFcVVibldTV1JnY3c5WGRlOG1hVXhVM0RZUU1sRy1HOVdSQ1lqbE1NZjRrLVh3?oc=5",
+      "publishedLabel": "12 Kas 2026",
+      "category": "istihdam",
+      "categoryLabel": "İstihdam & Eğitim",
+      "region": "Sincan OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-5-616e6164",
+      "title": "Anadolu OSB ve Ankara Kent Konseyi'nden Sakarya Meydan Muharebesi'nin 105. yıl dönümü kutlaması",
+      "summary": "Anka Haber kaynağında 13 Eyl 2026 tarihinde yayımlanan Malıköy · Anadolu OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Anka Haber",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObnB4OTlDWkhEWDhKS2JieENoNWQ4R0Rab3lvbUw5NXl0MFB5bFE4YXFlanFCb3U0RUtjRDlpa3JGS0RXRFptWjVmc3lRQl9XUkI5SENyd2NBd2hQSTdvVHUwbGc5X1dvck5aUlNFbmNGMFVHRHcwN2o1c1R5eWJzd3hoYlhNMWpXTnVGaFZTdTZreWF1MjUtVTNST3dFVGpjUjJGd1FkVU9EYnNBWG1lSkZkMFBlVTVOOGFFOWtpX3VQNDE0cXI1dW9yQQ?oc=5",
+      "publishedLabel": "13 Eyl 2026",
+      "category": "canli",
+      "categoryLabel": "Web Akışı",
+      "region": "Malıköy · Anadolu OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-6-6968616c",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni",
+      "summary": "Yatırımlar Dergisi kaynağında 14 Kas 2026 tarihinde yayımlanan Sincan OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOckYtSjhMVEtsTWh1WkVKQ1dPZ2xOd25JQTlGaURONnpGQXlldGJKNlI0Vl84bUtDOWFPdUhqUDU5dVVIdnJrOUJJa1VqeEFfNXoyVUV0WFE5Qm1OXzc2NGplOGJmOHJGZ2pzZG1CWERxVEFwcldJLXpwMjVuRmo0LWZHYjkxMVd4b3A1ZFhiZEhCMHdiZVlXV2wtREFvRWxOckg0NnUycTlPRXA5QmxnaFhMMXJ3TV8xQ2ZuYzFMXzlLb3JJTDZPbmtUNXlRSDAyZmZReTE2aFVNTUVrOEE4R24xZG8?oc=5",
+      "publishedLabel": "14 Kas 2026",
+      "category": "canli",
+      "categoryLabel": "Web Akışı",
+      "region": "Sincan OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-7-62616b61",
+      "title": "Bakan Uraloğlu: Sincan OSB-Kazan Soda Demiryolu Projesi'nde son aşamaya gelindi",
+      "summary": "DHA | Demirören Haber Ajansı kaynağında 23 Tem 2026 tarihinde yayımlanan Sincan OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "DHA | Demirören Haber Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0NqaWYwZ3R5YXhEU3V6R0V2cVNiSXQ0MkZZeExvN1FsU1ljRTRjV08zYUZVTm5hekxJZmk4RnNibkN4TE9zYjQyYjB2U3kwaEIyMUFjTmxHN210b09hNF9wclVnQlR0SkI5WFZKMjhtRTlsOHVvOVdBMWUzU0t4Q2FWd0w4SDdxSVlkNlFiWE02bEZWUThUVWZHZWh0d0o3a0NDSEQ4THhiTGJ4b01IOXU5S0lJWDRW?oc=5",
+      "publishedLabel": "23 Tem 2026",
+      "category": "ulasim",
+      "categoryLabel": "Ulaşım & Duyuru",
+      "region": "Sincan OSB",
+      "isLiveRss": true
+    },
+    {
+      "id": "rss-8-6261c59f",
+      "title": "Başkent OSB’de 152 bin m2'lik arsa yatırıma açıldı",
+      "summary": "Ekonomi Ankara kaynağında 04 Ağu 2026 tarihinde yayımlanan Başkent OSB gelişmesi. Haberin tam metni için kaynak bağlantısına gidebilirsiniz.",
+      "source": "Ekonomi Ankara",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQk93SXFfbkxLZFBZQVJrVTY3N25zR1hzWERMcGtoQmZtdFUzZzkzT0pCcldUMHUyUklaZGJNcVpJejR4alAxeEhOUW1aMmh3eTZoTEMyaUFLYXp4QkRNU01ZQzRSMXlBT0gyX2ZBUGY1cHdjVUpBSlFNRERnNEp0X1owdXZrR01CSzZNTQ?oc=5",
+      "publishedLabel": "04 Ağu 2026",
+      "category": "yatirim",
+      "categoryLabel": "Yatırım & Sanayi",
+      "region": "Başkent OSB",
+      "isLiveRss": true
+    }
+  ],
+  "groundingSources": [],
+  "jobRefreshError": "AI ilan tarama kotası geçici olarak doldu (Settings > Secrets üzerinden faturalandırmalı anahtar seçebilirsiniz). Canlı hava durumu, döviz ve mevcut ilanlar güncellendi."
+}

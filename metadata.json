@@ -1,0 +1,6 @@
+{
+  "name": "Sincan OSB İş",
+  "description": "Sincan OSB, Başkent OSB, Malıköy ve çevresindeki güncel vasıfsız, şoför ve usta iş ilanları bülteni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
